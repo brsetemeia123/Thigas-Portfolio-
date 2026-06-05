@@ -66,7 +66,7 @@ Este projeto faz parte da minha jornada de aprendizado e desenvolvimento profiss
 
 GitHub: (https://github.com/itsbrsetemeia)
 
-LinkedIn: Adicione seu LinkedIn aqui
+LinkedIn: (https://www.linkedin.com/in/itsbrsetemeia/)
 
 E-mail: siqueirathiaguinho2510@gmail.com
 
