@@ -1,4 +1,75 @@
-# Thigas-Portfolio-
-This is my portfolio: my work, my ideas, and what I can do, all in one place. 
+# 🌐 Portfólio Pessoal
 
-ericfd.readdy.co
+Bem-vindo ao repositório do meu portfólio pessoal!
+
+Este projeto foi desenvolvido para apresentar minhas habilidades, projetos, certificados e minha trajetória como estudante de programação.
+
+## 🚀 Sobre o Projeto
+
+O objetivo deste portfólio é reunir em um único lugar:
+
+* 💻 Projetos desenvolvidos por mim
+* 📜 Certificados e conquistas acadêmicas
+* 🛠️ Tecnologias que estudo e utilizo
+* 📈 Minha evolução na área de tecnologia
+* 📞 Formas de contato
+
+## ✨ Funcionalidades
+
+* Design moderno e responsivo
+* Seção de apresentação pessoal
+* Galeria de projetos
+* Área de certificados com filtros por categoria
+* Links para GitHub e demonstrações dos projetos
+* Navegação intuitiva
+* Compatível com dispositivos móveis
+
+## 🛠️ Tecnologias Utilizadas
+
+* HTML5
+* CSS3
+* JavaScript
+* Font Awesome
+* Google Fonts
+
+## 📂 Estrutura do Projeto
+
+```plaintext
+portfolio/
+│
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── assets/
+│   ├── images/
+│   └── certificates/
+└── README.md
+```
+
+## 📜 Certificados
+
+Os certificados são organizados por categorias para facilitar a navegação:
+
+* 💻 Programação
+* 🌎 Inglês
+* 📊 Administração
+* 🎨 Design
+* 📚 Outros
+
+## 🎯 Objetivo
+
+Este projeto faz parte da minha jornada de aprendizado e desenvolvimento profissional, servindo como uma vitrine dos meus conhecimentos e experiências.
+
+## 📫 Contato
+
+GitHub: https://github.com/SEU-USUARIO
+
+LinkedIn: Adicione seu LinkedIn aqui
+
+E-mail: [seuemail@exemplo.com](mailto:seuemail@exemplo.com)
+
+---
+
+⭐ Se você gostou do projeto, considere deixar uma estrela no repositório!
