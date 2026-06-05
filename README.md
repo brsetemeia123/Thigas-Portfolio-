@@ -64,11 +64,11 @@ Este projeto faz parte da minha jornada de aprendizado e desenvolvimento profiss
 
 ## 📫 Contato
 
-GitHub: https://github.com/SEU-USUARIO
+GitHub: (https://github.com/itsbrsetemeia)
 
 LinkedIn: Adicione seu LinkedIn aqui
 
-E-mail: [seuemail@exemplo.com](mailto:seuemail@exemplo.com)
+E-mail: siqueirathiaguinho2510@gmail.com
 
 ---
 
