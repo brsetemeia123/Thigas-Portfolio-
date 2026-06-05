@@ -35,17 +35,36 @@ O objetivo deste portfólio é reunir em um único lugar:
 ## 📂 Estrutura do Projeto
 
 ```plaintext
-portfolio/
+PORTFÓLIO/
 │
+├── img/
+│   ├── Captura de tela Bouquet Encantado.png
+│   ├── Captura de tela Eletric Center.png
+│   └── eu-memoji.png
+│
+├── projetos/
+│   │
+│   ├── Bouquet Encantado/
+│   │   ├── contato.html
+│   │   ├── index.html
+│   │   ├── lírio.jpg
+│   │   ├── obrigado.html
+│   │   ├── orquídea.jpg
+│   │   ├── rosa vermelha.jpg
+│   │   ├── samambaia.jpg
+│   │   └── style.css
+│   │
+│   └── Tabela Zebrada/
+│       ├── index.html
+│       └── style.css
+│
+├── certificados.html
+├── contato.html
 ├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── assets/
-│   ├── images/
-│   └── certificates/
-└── README.md
+├── interesses.html
+├── projetos.html
+├── sobre mim.html
+└── style.css
 ```
 
 ## 📜 Certificados
